@@ -1,0 +1,33 @@
+name: validate-application
+
+on:
+  pull_request:
+  push:
+    branches: [main, "rewrite/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@1.85.0
+        with:
+          targets: wasm32-unknown-unknown
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: taiki-e/install-action@wasm-pack
+      - run: npm --prefix frontend ci
+      - run: ./scripts/validate.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: kinetic-loom-${{ github.sha }}
+          path: frontend/dist
+          if-no-files-found: error

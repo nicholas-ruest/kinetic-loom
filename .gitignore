@@ -1,7 +1,6 @@
-/target
-/frontend/node_modules
-/frontend/dist
-/permit-mirror.sqlite*
-/evidence/runtime
+/target/
+/frontend/node_modules/
+/frontend/dist/
+/frontend/pkg/
+/artifacts/
 .DS_Store
-
