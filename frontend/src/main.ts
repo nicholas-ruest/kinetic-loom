@@ -21,7 +21,7 @@ root.innerHTML = `
   <header class="masthead">
     <a class="brand" href="#" aria-label="Kinetic Loom home"><span class="brand-mark">KL</span><span>Kinetic Loom</span></a>
     <div class="status"><span class="pulse"></span> Rust/WASM core active</div>
-    <a class="source" href="https://github.com/nicholas-ruest/permit-mirror" target="_blank" rel="noreferrer">View source ↗</a>
+    <a class="source" href="https://github.com/nicholas-ruest/kinetic-loom" target="_blank" rel="noreferrer">View source ↗</a>
   </header>
   <section class="hero">
     <div><p class="eyebrow">Behavior, woven into matter</p><h1>Compile motion<br><em>into the body.</em></h1></div>

@@ -2,7 +2,7 @@
 
 **Compile motion into matter.** Kinetic Loom is a complete browser application for designing soft robot morphologies, watching useful motion emerge, and testing recovery by physically disturbing the simulated body.
 
-[Open the live application](https://nicholas-ruest.github.io/permit-mirror/)
+[Open the live application](https://nicholas-ruest.github.io/kinetic-loom/)
 
 ![A soft robot body continuously morphing through reachable states](docs/assets/body-morph.svg)
 
