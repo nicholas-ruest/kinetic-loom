@@ -1,0 +1,39 @@
+name: exact-sha-evidence
+
+on:
+  pull_request:
+  push:
+    branches: [main, "build/**"]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v5
+      - uses: dtolnay/rust-toolchain@1.99.1
+        with:
+          components: rustfmt, clippy
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - uses: taiki-e/install-action@cargo-audit
+      - name: Install frozen frontend dependencies
+        run: npm --prefix frontend ci
+      - name: Install browser
+        run: npx --prefix frontend playwright install --with-deps chromium
+      - name: Validate exact candidate SHA
+        run: ./scripts/validate.sh
+      - name: Upload SHA-keyed evidence
+        if: always()
+        uses: actions/upload-artifact@v5
+        with:
+          name: permit-mirror-evidence-${{ github.sha }}
+          path: evidence/
+          if-no-files-found: error
+

@@ -1,0 +1,13 @@
+
+> permit-mirror-frontend@0.1.0 build
+> vite build
+
+vite v7.2.4 building client environment for production...
+transforming...
+✓ 32 modules transformed.
+rendering chunks...
+computing gzip size...
+dist/index.html                   0.61 kB │ gzip:  0.37 kB
+dist/assets/index-jnBg2dl7.css    7.83 kB │ gzip:  2.69 kB
+dist/assets/index-36PuiSDq.js   207.07 kB │ gzip: 64.92 kB │ map: 943.61 kB
+✓ built in 496ms

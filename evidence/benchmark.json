@@ -1,0 +1,31 @@
+{
+  "fixture": "frozen-authz-v1",
+  "tuning_data": "disjoint request metadata only; no Cedar/Rego outcomes or mismatch labels",
+  "held_out_data": "disjoint request ids scored only after the metadata rule is frozen",
+  "calibration_records": 8,
+  "frozen_stratum_rule": "oversample requests whose policy_surface == principal_expansion",
+  "rule_uses_policy_outcomes": false,
+  "sample_size": 48,
+  "seeds": 100,
+  "true_mismatch_rate": 0.02,
+  "baseline": {
+    "name": "direct_traffic_q_equals_p",
+    "detection_rate": 0.57,
+    "mean_absolute_error": 0.014075000000000004,
+    "mean_ess_ratio": 1.0
+  },
+  "candidate": {
+    "name": "risk_stratified_measure_carrying",
+    "detection_rate": 1.0,
+    "mean_absolute_error": 0.005182437612537695,
+    "mean_ess_ratio": 0.566484615400621
+  },
+  "detection_gain_percentage_points": 43.00000000000001,
+  "candidate_mae_regression_percentage_points": -0.8892562387462308,
+  "pass_criteria": [
+    "candidate rare-mismatch detection gain >= 20 percentage points",
+    "candidate weighted MAE no worse by > 0.5 percentage points",
+    "candidate mean ESS ratio >= 0.20"
+  ],
+  "passed": true
+}

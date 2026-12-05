@@ -1,0 +1,41 @@
+warning: manifest has no description, documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging permit-core v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-core)
+    Updating crates.io index
+    Packaged 4 files, 22.0KiB (5.9KiB compressed)
+warning: manifest has no description, documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging permit-engines v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-engines)
+    Updating crates.io index
+    Packaged 4 files, 57.7KiB (15.6KiB compressed)
+warning: manifest has no description, documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging permit-api v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-api)
+    Updating crates.io index
+    Packaged 6 files, 89.0KiB (23.5KiB compressed)
+warning: manifest has no description, documentation, homepage or repository
+  |
+  = note: see https://doc.rust-lang.org/cargo/reference/manifest.html#package-metadata for more info
+   Packaging permit-bench v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-bench)
+    Updating crates.io index
+    Packaged 4 files, 54.3KiB (15.2KiB compressed)
+   Verifying permit-core v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-core)
+   Compiling permit-core v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/permit-core-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.85s
+   Verifying permit-engines v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-engines)
+    Updating crates.io index
+   Unpacking permit-core v0.1.0 (registry `/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/tmp-registry`)
+   Compiling permit-engines v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/permit-engines-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.49s
+   Verifying permit-api v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-api)
+    Updating crates.io index
+   Unpacking permit-engines v0.1.0 (registry `/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/tmp-registry`)
+   Compiling permit-api v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/permit-api-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 7.96s
+   Verifying permit-bench v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/crates/permit-bench)
+    Updating crates.io index
+   Compiling permit-bench v0.1.0 (/Users/nicholasruest/Documents/Codex/2026-12-04/daily-github-project-build/work/permit-mirror/target/package/permit-bench-0.1.0)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 9.49s
