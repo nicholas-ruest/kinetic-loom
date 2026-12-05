@@ -1,4 +1,4 @@
-    Finished `release` profile [optimized] target(s) in 0.14s
+    Finished `release` profile [optimized] target(s) in 0.15s
      Running `target/release/permit-bench evidence/benchmark.json`
 {
   "fixture": "frozen-authz-v1",

@@ -1,4 +1,4 @@
-    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.25s
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
      Running unittests src/lib.rs (target/debug/deps/permit_api-0ae060c14cdb3bbf)
 
 running 9 tests
@@ -6,8 +6,8 @@ test tests::project_deserialization_denies_unknown_fields_and_wrong_version ... 
 test tests::contract_endpoint_serves_the_checked_document ... ok
 test tests::retained_runs_are_bounded ... ok
 test tests::database_round_trip_is_exact ... ok
-test tests::invalid_update_does_not_replace_accepted_state ... ok
 test tests::import_then_export_round_trips_exactly_over_http ... ok
+test tests::invalid_update_does_not_replace_accepted_state ... ok
 test tests::file_backed_database_survives_a_real_reopen ... ok
 test tests::invalid_second_trace_does_not_replace_accepted_state ... ok
 test tests::contract_matches_rust_project_and_run_responses ... ok
@@ -46,7 +46,7 @@ test tests::cooperative_deadline_stops_inside_draw_evaluation ... ok
 test tests::rego_rejects_non_boolean_decision ... ok
 test tests::both_real_engines_allow ... ok
 
-test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.12s
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
 
    Doc-tests permit_api
 

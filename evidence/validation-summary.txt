@@ -1,19 +1,7 @@
 permit-mirror validation
-sha=HEAD
-uncommitted
-dirty=?? .github/
-?? .gitignore
-?? Cargo.lock
-?? Cargo.toml
-?? LICENSE
-?? README.md
-?? crates/
-?? docs/
-?? evidence/
-?? frontend/
-?? rust-toolchain.toml
-?? scripts/
-started_utc=2026-12-05T16:01:36Z
+sha=947e23f027492ffbb9506b0d86c0e1c662302807
+dirty=clean
+started_utc=2026-12-05T16:04:22Z
 
 [rust-fmt]
 PASS rust-fmt
@@ -69,5 +57,5 @@ PASS frontend-prod-audit
 [browser-e2e]
 PASS browser-e2e
 
-finished_utc=2026-12-05T16:02:20Z
+finished_utc=2026-12-05T16:04:59Z
 failures=0

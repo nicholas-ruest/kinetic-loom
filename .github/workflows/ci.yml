@@ -10,7 +10,9 @@ permissions:
 
 jobs:
   verify:
-    runs-on: ubuntu-latest
+    # Playwright 1.57 does not publish Chromium for Ubuntu 26.04 yet. Pin the
+    # supported runner instead of allowing ubuntu-latest to drift underneath CI.
+    runs-on: ubuntu-24.04
     timeout-minutes: 35
     steps:
       - uses: actions/checkout@v5

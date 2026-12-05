@@ -1,7 +1,7 @@
 npm warn deprecated whatwg-encoding@3.1.1: Use @exodus/bytes instead for a more spec-conformant and faster implementation
 npm warn deprecated eslint@9.39.1: This version is no longer supported. Please see https://eslint.org/version-support for other options.
 
-added 292 packages, and audited 293 packages in 3s
+added 292 packages, and audited 293 packages in 4s
 
 69 packages are looking for funding
   run `npm fund` for details
