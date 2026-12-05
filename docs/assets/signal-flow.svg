@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Actuation signal flow</title>
+  <desc id="desc">Animated pulses travel through a typed graph from body recipe to live motion.</desc>
+  <defs><linearGradient id="bg2" x2="1" y2="1"><stop stop-color="#101722"/><stop offset="1" stop-color="#080b12"/></linearGradient><filter id="g2"><feGaussianBlur stdDeviation="5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg2)"/>
+  <text x="34" y="40" fill="#ff8a5c" font-family="monospace" font-size="12" letter-spacing="2">ACTUATION SIGNAL FLOW</text>
+  <g font-family="monospace" text-anchor="middle">
+    <g transform="translate(120 130)"><rect x="-70" y="-34" width="140" height="68" rx="10" fill="#111c25" stroke="#4de1d3"/><text y="5" fill="#f4f0e7" font-size="13">BODY RECIPE</text></g>
+    <g transform="translate(350 130)"><rect x="-78" y="-34" width="156" height="68" rx="10" fill="#111c25" stroke="#4de1d3"/><text y="5" fill="#f4f0e7" font-size="13">RUST GRAPH</text></g>
+    <g transform="translate(580 130)"><rect x="-78" y="-34" width="156" height="68" rx="10" fill="#111c25" stroke="#ff6b35"/><text y="5" fill="#f4f0e7" font-size="13">CONTACT CORE</text></g>
+    <g transform="translate(790 130)"><circle r="48" fill="#111c25" stroke="#ff6b35"/><text y="5" fill="#f4f0e7" font-size="13">MOTION</text><circle r="42" fill="none" stroke="#ff6b35" opacity=".2"><animate attributeName="r" values="38;58;38" dur="1.8s" repeatCount="indefinite"/><animate attributeName="opacity" values=".5;0;.5" dur="1.8s" repeatCount="indefinite"/></circle></g>
+  </g>
+  <g fill="none" stroke="#394451" stroke-width="3"><path id="p1" d="M190 130H272"/><path id="p2" d="M428 130H502"/><path id="p3" d="M658 130H742"/></g>
+  <g fill="#4de1d3" filter="url(#g2)"><circle r="6"><animateMotion dur="1.4s" repeatCount="indefinite"><mpath href="#p1"/></animateMotion></circle><circle r="6"><animateMotion dur="1.4s" begin=".45s" repeatCount="indefinite"><mpath href="#p2"/></animateMotion></circle></g>
+  <circle r="7" fill="#ff6b35" filter="url(#g2)"><animateMotion dur="1.4s" begin=".9s" repeatCount="indefinite"><mpath href="#p3"/></animateMotion></circle>
+  <text x="450" y="225" fill="#77828d" font-family="monospace" font-size="10" text-anchor="middle">RECIPE → TYPED STATE GRAPH → TERRAIN CONTACT → EMERGENT MOTION</text>
+</svg>

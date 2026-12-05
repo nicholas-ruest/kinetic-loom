@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Rust application pipeline</title>
+  <desc id="desc">Animated layers show Rust compiling to WebAssembly and driving the TypeScript canvas.</desc>
+  <defs><linearGradient id="bg4" x1="0" x2="1"><stop stop-color="#080b12"/><stop offset=".5" stop-color="#16222b"/><stop offset="1" stop-color="#080b12"/></linearGradient><filter id="g4"><feGaussianBlur stdDeviation="5" result="x"/><feMerge><feMergeNode in="x"/><feMergeNode in="SourceGraphic"/></feMerge></filter></defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg4)"/>
+  <text x="34" y="40" fill="#ff8a5c" font-family="monospace" font-size="12" letter-spacing="2">APPLICATION PIPELINE</text>
+  <g font-family="monospace" text-anchor="middle">
+    <g transform="translate(155 132)"><polygon points="0,-62 70,-31 70,31 0,62 -70,31 -70,-31" fill="#131b24" stroke="#ff6b35" stroke-width="2"/><text y="-4" fill="#f4f0e7" font-size="16">RUST</text><text y="17" fill="#89939e" font-size="9">FUNCTIONAL CORE</text></g>
+    <g transform="translate(450 132)"><polygon points="0,-62 70,-31 70,31 0,62 -70,31 -70,-31" fill="#131b24" stroke="#4de1d3" stroke-width="2"/><text y="-4" fill="#f4f0e7" font-size="16">WASM</text><text y="17" fill="#89939e" font-size="9">BOUNDARY</text></g>
+    <g transform="translate(745 132)"><polygon points="0,-62 70,-31 70,31 0,62 -70,31 -70,-31" fill="#131b24" stroke="#8b7cf6" stroke-width="2"/><text y="-4" fill="#f4f0e7" font-size="16">CANVAS</text><text y="17" fill="#89939e" font-size="9">TYPESCRIPT VIEW</text></g>
+  </g>
+  <path id="f1" d="M225 132H380" stroke="#3d4a55" stroke-width="3"/><path id="f2" d="M520 132H675" stroke="#3d4a55" stroke-width="3"/>
+  <g filter="url(#g4)"><circle r="7" fill="#ff6b35"><animateMotion dur="1.8s" repeatCount="indefinite"><mpath href="#f1"/></animateMotion></circle><circle r="7" fill="#4de1d3"><animateMotion dur="1.8s" begin=".9s" repeatCount="indefinite"><mpath href="#f2"/></animateMotion></circle></g>
+  <g fill="none" stroke-width="2" opacity=".6"><polygon points="155,62 225,101 225,163 155,202 85,163 85,101" stroke="#ff6b35"><animate attributeName="opacity" values=".25;1;.25" dur="2.7s" repeatCount="indefinite"/></polygon><polygon points="450,62 520,101 520,163 450,202 380,163 380,101" stroke="#4de1d3"><animate attributeName="opacity" values=".25;1;.25" begin=".9s" dur="2.7s" repeatCount="indefinite"/></polygon><polygon points="745,62 815,101 815,163 745,202 675,163 675,101" stroke="#8b7cf6"><animate attributeName="opacity" values=".25;1;.25" begin="1.8s" dur="2.7s" repeatCount="indefinite"/></polygon></g>
+  <text x="450" y="232" fill="#77828d" font-family="monospace" font-size="10" text-anchor="middle">DOMAIN LOGIC STAYS IN RUST · THE FRONTEND ONLY PRESENTS IT</text>
+</svg>

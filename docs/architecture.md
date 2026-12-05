@@ -27,7 +27,7 @@ The TypeScript layer owns DOM binding, input events, formatting, and canvas draw
 | Google AetherUX | Declarative recipe-to-runtime compilation boundary | No AetherUX package is bundled |
 | Cloudflare Agents | Bounded recovery/resume semantics | The static demo does not run the Agents SDK |
 
-The implementation remains original Apache-2.0 Rust and TypeScript. Project names identify source concepts and compatibility targets, not sponsorship.
+The implementation remains original MIT-licensed Rust and TypeScript. Project names identify source concepts and compatibility targets, not sponsorship.
 
 ## Research boundary
 

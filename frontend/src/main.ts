@@ -63,7 +63,7 @@ root.innerHTML = `
     </aside>
   </section>
   <section class="explain"><p class="eyebrow">What makes it different</p><div class="explain-grid"><h2>A controller asks a body to move.<br><em>Kinetic Loom asks which motions the body already contains.</em></h2><div><p>The simulation compiles a body recipe into a typed spring graph, measures reachable shapes, and retrieves a bounded recovery response after contact or disturbance.</p><p>This is an interactive demonstration of today’s frontier research signal—not a safety claim or hardware certification.</p></div></div></section>
-  <footer><span>Kinetic Loom · Apache-2.0</span><span>Rust functional core · TypeScript view layer</span></footer>
+  <footer><span>Kinetic Loom · MIT</span><span>Rust functional core · TypeScript view layer</span></footer>
 `;
 
 const required = <T extends Element>(selector: string): T => {

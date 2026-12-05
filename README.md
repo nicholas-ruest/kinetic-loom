@@ -1,8 +1,12 @@
-# Kinetic Loom
+# 🧬 Kinetic Loom
 
 **Compile motion into matter.** Kinetic Loom is a complete browser application for designing soft robot morphologies, watching useful motion emerge, and testing recovery by physically disturbing the simulated body.
 
 [Open the live application](https://nicholas-ruest.github.io/permit-mirror/)
+
+![A soft robot body continuously morphing through reachable states](docs/assets/body-morph.svg)
+
+![Actuation signals moving through the Rust simulation graph](docs/assets/signal-flow.svg)
 
 The product is intentionally not a policy, compliance, or administration workbench. Its functional core is Rust compiled to WebAssembly; TypeScript is restricted to the view, browser events, and canvas rendering.
 
@@ -26,6 +30,10 @@ Kinetic Loom turns the 2026-12-05 frontier signal—behavior as a property of re
 - **Cloudflare Agents:** durable/recoverable execution semantics inform the bounded recovery cycle; this static demo does not claim to run Cloudflare's agent runtime.
 
 These are honest compatibility and design boundaries, not bundled copies or false dependency claims. See [docs/architecture.md](docs/architecture.md).
+
+![A disturbance followed by nearest-case physical recovery](docs/assets/recovery-loop.svg)
+
+![The Rust-to-WASM-to-TypeScript application pipeline](docs/assets/rust-pipeline.svg)
 
 ## Run locally
 
@@ -63,4 +71,4 @@ contact simulation             state signature
              TypeScript canvas view
 ```
 
-Apache-2.0.
+MIT licensed. See [LICENSE](LICENSE).

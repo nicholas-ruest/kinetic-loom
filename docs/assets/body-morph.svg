@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="260" viewBox="0 0 900 260" role="img" aria-labelledby="title desc">
+  <title id="title">Reachable body states</title>
+  <desc id="desc">An animated soft robot expands, contracts, and advances across a terrain line.</desc>
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="45%" r="70%"><stop stop-color="#17272d"/><stop offset="1" stop-color="#080b12"/></radialGradient>
+    <filter id="glow"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  </defs>
+  <rect width="900" height="260" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#27313c" opacity=".55"><path d="M0 52H900M0 104H900M0 156H900M0 208H900"/><path d="M90 0V260M180 0V260M270 0V260M360 0V260M450 0V260M540 0V260M630 0V260M720 0V260M810 0V260"/></g>
+  <text x="34" y="40" fill="#ff8a5c" font-family="monospace" font-size="12" letter-spacing="2">REACHABLE BODY STATES</text>
+  <path d="M0 218 Q110 195 220 218 T440 218 T660 218 T900 218 V260H0Z" fill="#151b24" stroke="#5b6570"/>
+  <g filter="url(#glow)">
+    <g transform="translate(210 145)">
+      <animateTransform attributeName="transform" type="translate" values="210 145;450 145;690 145" dur="7s" repeatCount="indefinite"/>
+      <path d="M-60 0 L-30 -48 L25 -55 L68 -12 L52 42 L0 58 L-52 35 Z" fill="none" stroke="#ff6b35" stroke-width="3">
+        <animate attributeName="d" values="M-60 0 L-30 -48 L25 -55 L68 -12 L52 42 L0 58 L-52 35 Z;M-82 -8 L-22 -34 L42 -37 L78 4 L40 30 L-12 42 L-70 24 Z;M-60 0 L-30 -48 L25 -55 L68 -12 L52 42 L0 58 L-52 35 Z" dur="2.2s" repeatCount="indefinite"/>
+      </path>
+      <g fill="#f4f0e7" stroke="#4de1d3" stroke-width="3">
+        <circle cx="-60" cy="0" r="7"><animate attributeName="cy" values="0;-8;0" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="-30" cy="-48" r="7"><animate attributeName="cx" values="-30;-22;-30" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="25" cy="-55" r="7"><animate attributeName="cy" values="-55;-37;-55" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="68" cy="-12" r="7"><animate attributeName="cx" values="68;78;68" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="52" cy="42" r="7"><animate attributeName="cy" values="42;30;42" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="0" cy="58" r="7"><animate attributeName="cx" values="0;-12;0" dur="2.2s" repeatCount="indefinite"/></circle>
+        <circle cx="-52" cy="35" r="7"><animate attributeName="cy" values="35;24;35" dur="2.2s" repeatCount="indefinite"/></circle>
+      </g>
+    </g>
+  </g>
+  <text x="704" y="239" fill="#77828d" font-family="monospace" font-size="10">RUST · 60 HZ</text>
+</svg>
