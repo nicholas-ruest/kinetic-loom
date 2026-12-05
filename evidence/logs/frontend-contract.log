@@ -1,0 +1,6 @@
+
+> permit-mirror-frontend@0.1.0 check:contract
+> sh -c 'tmp=$(mktemp); openapi-typescript ../crates/permit-api/openapi.json -o "$tmp" && cmp "$tmp" src/generated/api.ts'
+
+✨ openapi-typescript 7.10.1
+🚀 ../crates/permit-api/openapi.json → /var/folders/yg/svwjlyq14nzb03wfgpqy3g100000gn/T/tmp.xjd1kceg3p [33.4ms]

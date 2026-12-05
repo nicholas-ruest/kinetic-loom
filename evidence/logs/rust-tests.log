@@ -1,0 +1,68 @@
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 0.18s
+     Running unittests src/lib.rs (target/debug/deps/permit_api-0ae060c14cdb3bbf)
+
+running 9 tests
+test tests::project_deserialization_denies_unknown_fields_and_wrong_version ... ok
+test tests::contract_endpoint_serves_the_checked_document ... ok
+test tests::retained_runs_are_bounded ... ok
+test tests::database_round_trip_is_exact ... ok
+test tests::import_then_export_round_trips_exactly_over_http ... ok
+test tests::invalid_update_does_not_replace_accepted_state ... ok
+test tests::file_backed_database_survives_a_real_reopen ... ok
+test tests::invalid_second_trace_does_not_replace_accepted_state ... ok
+test tests::contract_matches_rust_project_and_run_responses ... ok
+
+test result: ok. 9 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.06s
+
+     Running unittests src/main.rs (target/debug/deps/permit_api-39d3d81067d4ea2d)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/main.rs (target/debug/deps/permit_bench-470d4641e7bdd302)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/permit_core-bd12b8816d860cec)
+
+running 4 tests
+test tests::draws_are_deterministic ... ok
+test tests::candidate_proposal_preserves_support_and_normalizes ... ok
+test tests::invalid_state_is_rejected ... ok
+test tests::support_gap_and_low_ess_abstain_instead_of_qualifying ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests src/lib.rs (target/debug/deps/permit_engines-af4114e856b91826)
+
+running 6 tests
+test tests::cedar_rejects_malformed_policy ... ok
+test tests::malformed_entities_are_rejected_by_real_cedar_parser ... ok
+test tests::explicit_support_gap_is_rejected_before_policy_decisions ... ok
+test tests::cooperative_deadline_stops_inside_draw_evaluation ... ok
+test tests::rego_rejects_non_boolean_decision ... ok
+test tests::both_real_engines_allow ... ok
+
+test result: ok. 6 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.04s
+
+   Doc-tests permit_api
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests permit_core
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+   Doc-tests permit_engines
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

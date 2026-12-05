@@ -1,0 +1,61 @@
+permit-mirror validation
+sha=947e23f027492ffbb9506b0d86c0e1c662302807
+dirty=clean
+started_utc=2026-12-05T16:04:22Z
+
+[rust-fmt]
+PASS rust-fmt
+
+[rust-clippy]
+PASS rust-clippy
+
+[rust-tests]
+PASS rust-tests
+
+[rust-release]
+PASS rust-release
+
+[rust-docs]
+PASS rust-docs
+
+[rust-package]
+PASS rust-package
+
+[rustsec-runtime]
+PASS rustsec-runtime
+
+[chrono-unreachable]
+PASS chrono-unreachable
+
+[forbidden-unsafe]
+PASS forbidden-unsafe
+
+[frontier-benchmark]
+PASS frontier-benchmark
+
+[frontend-frozen]
+PASS frontend-frozen
+
+[frontend-contract]
+PASS frontend-contract
+
+[frontend-typecheck]
+PASS frontend-typecheck
+
+[frontend-lint]
+PASS frontend-lint
+
+[frontend-tests]
+PASS frontend-tests
+
+[frontend-build]
+PASS frontend-build
+
+[frontend-prod-audit]
+PASS frontend-prod-audit
+
+[browser-e2e]
+PASS browser-e2e
+
+finished_utc=2026-12-05T16:04:59Z
+failures=0
